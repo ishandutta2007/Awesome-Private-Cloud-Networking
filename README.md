@@ -68,7 +68,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[Headscale](https://github.com/juanfont/headscale)** [![GitHub Repo stars](https://img.shields.io/github/stars/juanfont/headscale?style=social)](https://github.com/juanfont/headscale/stargazers) | ~22.5k | Open-source, self-hosted implementation of the Tailscale control plane. Allows running your own Tailscale-compatible coordination server. Supports ACLs, DERP maps, and ephemeral nodes. **Best for**: teams wanting full control over their Tailscale mesh without relying on Tailscale's SaaS control plane. |
 | **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub Repo stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social)](https://github.com/netbirdio/netbird/stargazers) | ~14.5k | Self-hosted WireGuard mesh with **officially supported self-hosted control plane**—unlike Tailscale, which keeps its coordination server proprietary and relies on community Headscale for self-hosting. **Built-in reverse proxy** (Traefik-based) provisions public domains with automatic TLS and forwards traffic through the encrypted tunnel. **Key differentiator**: can forward **raw TCP, UDP, and TLS**, not just HTTP—enabling game servers, VoIP, and other Layer 4 services that Cloudflare Tunnel and Tailscale Funnel cannot proxy. Entire control plane (management, signal, relay, STUN, database, Traefik) self-contained in Docker Compose with Let's Encrypt automation. **Best for**: teams wanting self-hosted mesh VPN plus reverse proxy for non-HTTP services. |
@@ -82,7 +82,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[gotunnel](https://github.com/gotunnel/gotunnel)** [![GitHub Repo stars](https://img.shields.io/github/stars/gotunnel/gotunnel?style=social)](https://github.com/gotunnel/gotunnel/stargazers) | ~800 | Lightweight self-hosted TCP tunneling system in Go. Token-based auth, protocol-agnostic (HTTP, gRPC, databases, SSH), auto port assignment, optional TLS, single binary deployment. **Best for**: simple TCP tunneling without a full platform. |
 | **[DevDoor](https://github.com/devdoor/devdoor)** [![GitHub Repo stars](https://img.shields.io/github/stars/devdoor/devdoor?style=social)](https://github.com/devdoor/devdoor/stargazers) | ~600 | Open-source Python CLI and self-hostable relay for local HTTPS domains and streaming tunnels. Supports SSE, WebSockets, request replay, and custom domains. Both CLI and relay server are open source. **Best for**: developers wanting local HTTPS and shareable tunnels with a self-hosted relay option. |
 
-> **Sorted by GitHub stars (descending)** — Star counts approximate as of March 2026.
+> **Sorted by GitHub_Stars (descending)** — Stars_Counts approximate as of March 2026.
 
 ### Additional Strong Open-Source Options 🔧
 
